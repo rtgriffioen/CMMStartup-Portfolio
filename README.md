@@ -1,4 +1,4 @@
-# CMM Input Automation
+# CMMStartup
 
 **Engineering Project Portfolio**
 
